@@ -5,10 +5,10 @@
 
 ### Welcome to my GitHub! 👋
 **I'm Murilo Angelini 🚀**
-* 💻 **Back-End Developer** (APIs REST & Engenharia de Dados)
+* 💻 **Back-End Developer** (APIs REST & Análise de Dados)
 * 🏠 **From:** Brazil 🇧🇷
-* 📚 **Currently Working With:** Node.js, Python & PostgreSQL
-* 🎯 **Focus:** Arquitetura de sistemas escaláveis, IoT e processamento de dados
+* 📚 **Currently Learning:** Python
+
 
 <p>
   <a href="https://www.linkedin.com/in/muriloangelini/" target="_blank">
@@ -71,21 +71,10 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Muyuki10&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muyuki10&layout=compact&langs_count=6&theme=github_dark&hide_border=true" />
-</div>
-
----
 
 ### 🐍 Contributions
 
